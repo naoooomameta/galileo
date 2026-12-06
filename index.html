@@ -832,6 +832,9 @@ a.media-card{text-decoration:none;color:inherit;cursor:pointer}
 .bk-checkbox:has(input:checked),.bk-radio:has(input:checked){border-color:var(--primary);background:rgba(14,74,56,.04)}
 .bk-checkbox input,.bk-radio input{accent-color:var(--primary)}
 .bk-radio-group{display:flex;gap:10px}
+.bk-format-fixed{margin:0;padding:12px 14px;border:2px solid var(--primary);border-radius:10px;background:rgba(14,74,56,.04);font-size:14px;line-height:1.7;color:var(--text)}
+.bk-format-fixed strong{color:var(--primary)}
+.bk-format-fixed span{font-size:12px;color:var(--text-light)}
 .bk-submit-btn{width:100%;padding:16px;border:none;border-radius:12px;background:linear-gradient(135deg,var(--primary),var(--primary-light));color:var(--white);font-size:16px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:all .3s;box-shadow:0 4px 16px rgba(14,74,56,.2);margin-top:8px}
 .bk-submit-btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(14,74,56,.3)}
 .bk-submit-btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
@@ -2606,11 +2609,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
         </div>
         <div class="bk-form-group">
-          <label>ご希望の相談形式</label>
-          <div class="bk-radio-group">
-            <label class="bk-radio"><input type="radio" name="format" value="オンライン（Google Meet）" checked><span>オンライン（Google Meet）</span></label>
-            <label class="bk-radio"><input type="radio" name="format" value="電話"><span>電話</span></label>
-          </div>
+          <label>ご相談の形式</label>
+          <input type="hidden" name="format" value="電話">
+          <p class="bk-format-fixed"><strong>お電話</strong>（約30分）<br><span>ご予約の日時に、ご入力いただいた電話番号へ担当よりお電話いたします。</span></p>
         </div>
         <div class="bk-form-group">
           <label>伝言・ご質問（任意）</label>
@@ -2637,7 +2638,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="booking-success-name" id="bookingSuccessName"></p>
       <p class="booking-success-msg">確認メールをお送りしました。<br>ご予約日時:</p>
       <div class="booking-success-slot" id="bookingSuccessSlot"></div>
-      <p class="booking-success-note">※ オンラインの場合、Google MeetのURLを<br>前日までにメールでお送りします。</p>
+      <p class="booking-success-note">※ ご予約の日時に、ご入力いただいた電話番号へ<br>担当よりお電話いたします。</p>
       <button class="bk-done-btn" onclick="closeBookingModal()">閉じる</button>
     </div>
   </div>
@@ -3024,7 +3025,7 @@ function submitBooking(e) {
     concerns.push(cb.value);
   });
 
-  var format = document.querySelector('#bookingForm input[name="format"]:checked');
+  var format = document.querySelector('#bookingForm input[name="format"]');
 
   var params = new URLSearchParams({
     action: 'booking',
@@ -3074,7 +3075,7 @@ function loadAllSlots() {
 
   wrap.innerHTML = '<div class="slot-loading"><div class="slot-spinner"></div>空き枠を読み込み中…</div>';
 
-  fetch(BOOKING_GAS_URL + '?limit=168&days=14')
+  fetch(BOOKING_GAS_URL + '?limit=200&days=14')
     .then(function(r) { return r.json(); })
     .then(function(data) {
       if (data.result !== 'success' || !data.slots || data.slots.length === 0) {
