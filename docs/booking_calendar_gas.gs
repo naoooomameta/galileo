@@ -18,7 +18,7 @@ var SHINDAN_SHEET_ID = '1FSV7hyX8lr9WD6hDV6gQJ9IjS4Z8w_M7mF1hrlB8KL0'; // 無料
 var NOTIFY_EMAIL = 'galileogalilei.sciences@gmail.com';
 var SLOT_DURATION_MIN = 60;
 var START_HOUR = 10;
-var END_HOUR = 22;
+var END_HOUR = 23; // 受付枠 10:00〜23:00（最終枠 22:00〜23:00）
 var DAYS_AHEAD_DEFAULT = 14;
 var BRAND_NAME = 'ガリレオ';
 var SITE_URL = 'https://galileo-sciences.com/';
@@ -597,7 +597,7 @@ function sendBookingConfirmation(params) {
     '当日はお子様の学習状況や志望校について、',
     'お気軽にご相談ください。',
     '',
-    '※ オンラインの場合、Google MeetのURLを前日までにメールでお送りします。',
+    '※ ご予約の日時に、ご入力いただいた電話番号へ担当よりお電話いたします。',
     '※ ご都合が悪くなった場合は、お早めにご連絡ください。',
     '',
     '━━━━━━━━━━━━━━━━━',
