@@ -90,7 +90,7 @@
     {
       id: 'case01', pull: '苦手科目の優先順位を明確にしてもらえたことで、得意な数学・物理に逃げる癖がなくなりました。', no: '01', group: 'A', category: '最難関国公立・医学部',
       university: '東京大学', faculty: '理科一類', initials: 'S.T',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['全科目バランス', '苦手科目克服', '合格ロードマップ'],
       image: 'img/voices/東京大学 理科一類.jpg',
       q1: '数学と物理は得意でしたが、得意科目に頼りすぎて化学と英語が伸び悩んでいました。東大理一を目指すには全科目のバランスが必要だと感じ、理系専門で戦略的に指導してくれる塾を探してガリレオにたどり着きました。',
@@ -101,7 +101,7 @@
     {
       id: 'case02', pull: '数学の答案で「なぜその式変形をするのか」を言語化する習慣がつき、論理の飛躍がなくなりました。', no: '02', group: 'A', category: '最難関国公立・医学部',
       university: '京都大学', faculty: '工学部', initials: 'T.Y',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['記述添削', '数学答案', '論理力'],
       image: 'img/voices/京都大学 工学部.jpg',
       q1: '京大工学部を志望していましたが、二次試験の数学の記述で減点が多く、答案の書き方に課題がありました。記述答案を丁寧に添削してくれる理系専門塾を探していたところ、ガリレオの体験指導で的確な指摘を受けて入塾を決めました。',
@@ -112,7 +112,7 @@
     {
       id: 'case03', no: '03', group: 'A', category: '最難関国公立・医学部',
       university: '東京工業大学', faculty: '', initials: 'E.K',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['難関理系対策', '物理の本質理解', '配点戦略'],
       image: 'img/voices/東京工業大学.jpg',
       q1: '東工大は数学と理科の配点が非常に高く、ハイレベルな問題に対応できる指導が必要でした。学校の授業や一般的な塾では物足りず、理系に特化して難関理系大学の対策ができる塾を探していました。',
@@ -123,7 +123,7 @@
     {
       id: 'case04', pull: '地方在住でも、オンラインで首都圏と同じレベルの理系指導を受けられた点が一番ありがたかったです。', no: '04', group: 'A', category: '最難関国公立・医学部',
       university: '北海道大学', faculty: '理学部', initials: 'K.S',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['地方在住', 'オンライン指導', '二次記述対策'],
       image: 'img/voices/北海道大学 理学部.jpg',
       q1: '地方在住で、理系専門の塾が近くにありませんでした。北大理学部を目指すための二次対策をオンラインで受けられる塾を探していたところ、ガリレオの体験授業で講師の説明がとても丁寧で、安心して任せられると感じました。',
@@ -134,7 +134,7 @@
     {
       id: 'case05', no: '05', group: 'A', category: '早慶・難関私立理系',
       university: '早稲田大学', faculty: '先進理工学部', initials: 'W.K',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['私立理系の傾向対策', '過去問分析', '融合問題'],
       image: 'img/voices/早稲田大学 先進理工学部.jpg',
       q1: '早稲田の先進理工を目指していましたが、私立理系特有の出題傾向への対策が手薄でした。志望校の傾向に合わせて指導してくれる理系専門塾を探し、ガリレオの過去問分析の精度の高さに惹かれて入塾を決めました。',
@@ -145,7 +145,7 @@
     {
       id: 'case06', pull: '質問しづらいタイプの娘が、先生には遠慮なく聞けるようになったのが印象的でした。', no: '06', group: 'A', category: '早慶・難関私立理系',
       university: '慶應義塾大学', faculty: '理工学部', initials: 'Y.H',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['完全個別', '有機化学の克服', '苦手を得意に'],
       image: 'img/voices/慶應義塾大学 理工学部.jpg',
       q1: '慶應理工を目指していましたが、数学と理科のレベルが高く、独学では限界を感じていました。完全個別で一人ひとりに合わせて指導してくれる理系専門塾を探していたとき、ガリレオの体験指導で娘の課題を的確に指摘してもらえました。',
@@ -156,7 +156,7 @@
     {
       id: 'case07', pull: '親が口を出さなくても学習が回るようになり、家庭の雰囲気も穏やかになりました。', no: '07', group: 'A', category: '早慶・難関私立理系',
       university: '東京理科大学', faculty: '工学部', initials: 'M.I',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['毎日課題', '学習習慣', '自己管理サポート'],
       image: 'img/voices/東京理科大 工学部.jpg',
       q1: '理科大の工学部を志望していましたが、本人の自己管理が苦手で学習計画が続きませんでした。毎日の学習を管理してくれて、理系科目をしっかり指導してくれる塾を探していたところ、ガリレオの仕組みに可能性を感じて相談しました。',
@@ -167,7 +167,7 @@
     {
       id: 'case08', no: '08', group: 'A', category: '最難関国公立・医学部',
       university: '東京医科歯科大学', faculty: '医学部', initials: 'N.K',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['医学部', '高精度演習', '戦略的対策'],
       image: 'img/voices/東京医科歯科大学 医学部.jpg',
       q1: '医学部志望で、共通テストの高得点と二次の理科・数学の両方で高い完成度が求められる状況でした。医学部受験のノウハウを持つ理系専門塾が必要だと感じ、ガリレオの合格実績と指導方針を見て入塾を決めました。',
@@ -178,7 +178,7 @@
     {
       id: 'case09', pull: '苦手だった電磁気を基礎の原理から教えていただき、暗記ではなく理解で解けるようになりました。', no: '09', group: 'B', category: 'MARCH理工系',
       university: '明治大学', faculty: '理工学部', initials: 'F.U',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['物理（電磁気）', '原理から理解', '弱点克服'],
       image: 'img/voices/明治大学 理工学部.jpg',
       q1: '明治の理工を志望していましたが、数学は得意な一方で物理の力学・電磁気が苦手で伸び悩んでいました。理系科目に特化して、苦手分野をピンポイントで対策してくれる塾を探していたところ、ガリレオの体験指導で的確に弱点を指摘してもらえました。',
@@ -189,7 +189,7 @@
     {
       id: 'case10', no: '10', group: 'B', category: 'MARCH理工系',
       university: '青山学院大学', faculty: '理工学部', initials: 'N.H',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['数III微積', '完全個別', '基礎から積み上げ'],
       image: 'img/voices/青山学院大学 理工学部.jpg',
       q1: '青学の理工を目指していましたが、数学IIIの微積分でつまずき、応用問題に全く手が出ない状態でした。完全個別で数IIIを基礎から丁寧に見てくれる理系専門塾を探し、ガリレオに相談しました。',
@@ -200,7 +200,7 @@
     {
       id: 'case11', no: '11', group: 'B', category: 'MARCH理工系',
       university: '立教大学', faculty: '理学部', initials: 'K.N',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['私立理系の傾向対策', '過去問分析', '化学理論'],
       image: 'img/voices/立教大学 理学部.png',
       q1: '立教の理学部を志望していましたが、私立理系の出題傾向への対策が手薄で、過去問で思うように点が取れませんでした。志望校の傾向を踏まえた対策をしてくれる理系専門塾を探していたところ、ガリレオの過去問分析の精度に惹かれました。',
@@ -211,7 +211,7 @@
     {
       id: 'case12', no: '12', group: 'B', category: 'MARCH理工系',
       university: '中央大学', faculty: '理工学部', initials: 'T.Y',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['毎日課題', '学習習慣', '生活リズム改善'],
       image: 'img/voices/中央大学 理工学部.jpg',
       q1: '中央大学の理工学部を目指していましたが、本人の自己管理が苦手で学習計画が三日坊主になりがちでした。毎日の学習を管理しつつ理系科目をしっかり指導してくれる塾を探し、ガリレオの毎日サポートの仕組みに可能性を感じました。',
@@ -222,7 +222,7 @@
     {
       id: 'case13', no: '13', group: 'B', category: 'MARCH理工系',
       university: '法政大学', faculty: '生命科学部', initials: 'A.M',
-      grade: '高校3年生', year: '2025年度',
+      grade: '高校3年生',
       tags: ['複数科目のバランス', '生物の記述対策', '全体最適'],
       image: 'img/voices/法政大学 生命科学部.jpg',
       q1: '法政の生命科学部を志望していましたが、生物と化学のバランスがうまく取れず、どちらも中途半端な状態でした。理系科目を横断的に見て計画を立ててくれる専門塾を探していたところ、ガリレオの戦略的な指導方針に惹かれました。',
@@ -343,7 +343,7 @@
       '<div class="voice-showcase-badge">合格 ' + esc(uniLabel(c)) + '</div>' +
       '<p class="voice-feature-quote">' + esc(c.q4) + '</p>' +
       '<div class="voice-tags">' + tags + '</div>' +
-      '<p class="voice-feature-author">' + esc(uniLabel(c)) + ' 合格／' + esc(c.initials) + ' さん（' + esc(c.grade) + '・' + esc(c.year) + '）保護者様の声</p>';
+      '<p class="voice-feature-author">' + esc(uniLabel(c)) + ' 合格／' + esc(c.initials) + ' さん（' + esc(c.grade) + '）保護者様の声</p>';
     reveal(el);
   }
 
@@ -360,7 +360,7 @@
       '<div class="voice-avatar">' + esc(c.initials) + '</div>' +
       '<div class="voice-card-top-info">' +
       '<span class="voice-badge">合格 ' + esc(uniLabel(c)) + '</span>' +
-      '<div class="voice-detail-meta">' + esc(c.category) + '｜' + esc(c.grade) + '・' + esc(c.year) + '（保護者様の声）</div>' +
+      '<div class="voice-detail-meta">' + esc(c.category) + '｜' + esc(c.grade) + '（保護者様の声）</div>' +
       '</div></div>' +
       '<div class="voice-case-no">CASE ' + esc(c.no) + '</div>' +
       '</div>' +
@@ -534,7 +534,7 @@
         '<figcaption>' +
         '<span class="proof-card-badge">合格 ' + esc(uniLabel(c)) + '</span>' +
         '<p class="proof-card-quote">「' + esc(c.pull || c.q2) + '」</p>' +
-        '<p class="proof-card-author">' + esc(c.initials) + ' さん（' + esc(c.grade) + '・' + esc(c.year) + '）保護者様の手書きアンケートより</p>' +
+        '<p class="proof-card-author">' + esc(c.initials) + ' さん（' + esc(c.grade) + '）保護者様の手書きアンケートより</p>' +
         '</figcaption>' +
         '</figure>';
     }).join('');
