@@ -271,13 +271,38 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 </div>
 <script>
-// 申込みボタンのクリックを dataLayer に送る（どのボタンから申込みに進んだかの分析用）
-document.addEventListener('click',function(e){
-  var a=e.target.closest&&e.target.closest('a[data-cta]');
-  if(!a)return;
-  window.dataLayer=window.dataLayer||[];
-  window.dataLayer.push({event:'lp_cta_click',lp_name:'sugaku-senmon',cta_id:a.getAttribute('data-cta'),cta_text:(a.innerText||'').replace(/\s+/g,' ').trim().slice(0,40)});
-},true);
+(function(){
+  // Google広告のクリックID（gclid / gbraid / wbraid）と utm を申込フォーム（teacher-sano.com）へ引き継ぐ。
+  // 別ドメインのフォームでも、送信時のコンバージョンが広告クリックに紐づくようにするための処理。
+  var KEYS=['gclid','gbraid','wbraid','utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
+  var STORE='glp_ad_params';
+  var params={};
+  try{ params=JSON.parse(sessionStorage.getItem(STORE)||'{}')||{}; }catch(e){ params={}; }
+  var q=new URLSearchParams(location.search), found=false;
+  KEYS.forEach(function(k){ var v=q.get(k); if(v){ params[k]=v; found=true; } });
+  if(!params.gclid){
+    var m=document.cookie.match(/(?:^|;\s*)_gcl_aw=([^;]+)/);
+    if(m){ var parts=decodeURIComponent(m[1]).split('.'); if(parts.length>=3){ params.gclid=parts.slice(2).join('.'); } }
+  }
+  if(found){ try{ sessionStorage.setItem(STORE,JSON.stringify(params)); }catch(e){} }
+  function decorate(a){
+    try{
+      var u=new URL(a.href);
+      Object.keys(params).forEach(function(k){ if(params[k] && !u.searchParams.has(k)) u.searchParams.set(k,params[k]); });
+      a.href=u.toString();
+    }catch(e){}
+  }
+  function decorateAll(){ document.querySelectorAll('a[href*="teacher-sano.com/form-galileo-kanno"]').forEach(decorate); }
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',decorateAll); } else { decorateAll(); }
+  // 申込みボタンのクリックを dataLayer に送る（どのボタンから申込みに進んだかの分析用）
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-cta]');
+    if(!a)return;
+    decorate(a);
+    window.dataLayer=window.dataLayer||[];
+    window.dataLayer.push({event:'lp_cta_click',lp_name:'sugaku-senmon',cta_id:a.getAttribute('data-cta'),cta_text:(a.innerText||'').replace(/\s+/g,' ').trim().slice(0,40)});
+  },true);
+})();
 </script>
 </body>
 </html>
