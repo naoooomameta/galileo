@@ -1399,7 +1399,7 @@ a.media-card{text-decoration:none;color:inherit;cursor:pointer}
 .hcta-kicker{font-size:13px;font-weight:700;letter-spacing:.06em;opacity:.95}
 .hcta-title{font-size:19px;font-weight:800;line-height:1.4;letter-spacing:.02em}
 .hcta-desc{font-size:13px;line-height:1.7;margin-top:4px;font-weight:500}
-.hcta--fee,.hcta--consult{grid-column:span 3;padding-top:22px;padding-bottom:22px}
+.hcta--fee,.hcta--consult{grid-column:1/-1;padding-top:22px;padding-bottom:22px}
 .hcta--fee .hcta-title,.hcta--consult .hcta-title{font-size:24px}
 .hcta--fee{background:linear-gradient(135deg,var(--cta),var(--cta-light));color:var(--white);box-shadow:0 4px 16px rgba(196,154,60,.28)}
 .hcta--consult{background:var(--white);color:var(--primary);border:2px solid var(--primary)}
@@ -1721,10 +1721,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <a href="pages/voices.html" class="hero-pill"><span>ガリレオで<em>志望校に合格</em>した</span><span>先輩の声をご紹介！</span></a>
     <div class="hero-cta">
-      <a href="pages/contact.html?kind=fee" class="hcta hcta--fee">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8.5 6.5h7v3h-7zM8.5 13h.01M12 13h.01M15.5 13h.01M8.5 17h.01M12 17h.01M15.5 17h.01"/></svg>
-        <span class="hcta-body"><span class="hcta-kicker">＼ わかりやすい！／</span><span class="hcta-title">授業料について</span><span class="hcta-desc">コース別の授業料を、個別にご案内します。</span></span>
-      </a>
       <a href="pages/contact.html?kind=course" class="hcta hcta--consult">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-4-3h-3"/></svg>
         <span class="hcta-body"><span class="hcta-title"><span>入塾・学習相談</span><span class="hcta-tail">はこちら</span></span><span class="hcta-desc">入塾のご相談や学習の進め方など、お気軽にご相談ください。</span></span>
@@ -2485,9 +2481,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- ===== フローティングCTA（右下・無料相談＋LINE） ===== -->
-<div class="side-cta" aria-label="無料体験・授業料のご案内">
+<div class="side-cta" aria-label="無料体験のご案内">
   <a class="side-cta__trial" href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4.5L16.5 4a2.1 2.1 0 0 1 3 3L8 18.5z"/><path d="M14.5 6l3.5 3.5"/></svg><span>無料体験は<br>こちら</span></a>
-  <a class="side-cta__fee" href="pages/contact.html?kind=fee"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8.5 6.5h7v3h-7zM8.5 13h.01M12 13h.01M15.5 13h.01M8.5 17h.01M12 17h.01M15.5 17h.01"/></svg><span>授業料は<br>こちら</span></a>
 </div>
 <div class="float-cta" id="floatCta" aria-label="お問い合わせ">
   <a class="float-cta__btn float-cta__consult" href="#contact">
